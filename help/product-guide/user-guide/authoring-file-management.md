@@ -22,9 +22,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 43e3af5a6d753e6124acf1d56e99497f6b9c4cd9
+source-git-commit: 042d1c46026ea8994a2b639f64b1dc2bde344cd4
 workflow-type: tm+mt
-source-wordcount: '3598'
+source-wordcount: '3550'
 ht-degree: 0%
 ---
 # Gestione di file e cartelle {#id2116G0L08XA}
@@ -82,17 +82,16 @@ Una volta completata l&#39;operazione, viene attivata una notifica di esito posi
 
   Se si sceglie l&#39;opzione **Mantieni entrambi i file\(s\)**, viene creata una nuova copia del file con il suffisso \(come nomefile0.extension\). Al file appena copiato viene assegnato anche un nuovo UUID.
 
-  Con l&#39;opzione Sovrascrivi file esistente\(s\), se si sceglie di creare una versione dalla copia di lavoro esistente, viene creata anche una nuova versione dalla copia di lavoro del documento.
-
   >[!NOTE]
   >
-  > La funzionalità **Crea nuova versione per file caricato** deve essere abilitata dall&#39;amministratore. Se questa funzione è abilitata, viene creata una nuova versione per il file caricato. Se l’opzione è deselezionata, non viene creata una versione del file caricato. Per ulteriori dettagli, visualizzare la sezione *Crea nuova versione per il file caricato* nella sezione Installare e configurare Adobe Experience Manager Guides as a Cloud Service.
+  ><i>Nota: verrà creata una nuova versione per il file caricato.</i> Il messaggio viene visualizzato quando l&#39;amministratore abilita la funzionalità **Crea nuova versione per file caricato (create.ver.new.content)**. Quando questa funzione è abilitata, viene creata una nuova versione per il file caricato. Per ulteriori informazioni, vedere la sezione [Crea nuova versione per il file caricato](../install-conf-guide/version-management.md#create-new-version-for-uploaded-file) nell&#39;articolo Gestione delle versioni.
+
 
   Se un file è già stato estratto per essere modificato da un altro utente e si tenta di caricare e sovrascrivere il file esistente, il file non riesce e viene visualizzato un errore.
 
   >[!NOTE]
   >
-  >La funzionalità **Sovrascrivi file estratto al caricamento** deve essere disabilitata dall&#39;amministratore. Se questa funzionalità è attivata, è possibile sovrascrivere i file estratti. Se la funzionalità non è abilitata, non è possibile sovrascrivere un file estratto. Per ulteriori dettagli, visualizzare la sezione *Sovrascrivi file estratto al caricamento* nell&#39;installazione e configurazione di Adobe Experience Manager Guides as a Cloud Service.
+  >La funzionalità **Sovrascrivi file estratto al caricamento** deve essere disabilitata dall&#39;amministratore. Se questa funzionalità è attivata, è possibile sovrascrivere i file estratti. Se la funzionalità non è abilitata, non è possibile sovrascrivere un file estratto. Per ulteriori dettagli, visualizzare la sezione [Sovrascrivi file estratto al caricamento](../install-conf-guide/version-management.md#overwrite-checked-out-file-on-upload) nell&#39;articolo sulla gestione delle versioni.
 
 
 - *Trascina i file in un percorso diverso*: viene creata una nuova copia del file e viene assegnato un nuovo UUID nella nuova posizione. In questo caso, il nome del file è uguale al nome del file originale.
@@ -106,7 +105,7 @@ Una volta completata l&#39;operazione, viene attivata una notifica di esito posi
 
 Quando il file viene sovrascritto, il nome o l’UUID del file non vengono modificati.
 
-La funzionalità **Crea nuova versione per file caricato** deve essere abilitata dall&#39;amministratore. Se questa funzione è abilitata, viene creata una nuova versione per il file caricato. Se l’opzione è deselezionata, non viene creata una versione del file caricato. Per ulteriori dettagli, visualizzare la sezione *Crea nuova versione per il file caricato* nella sezione Installare e configurare Adobe Experience Manager Guides as a Cloud Service.
+><i>Nota: verrà creata una nuova versione per il file caricato.</i> Il messaggio viene visualizzato quando l&#39;amministratore abilita la funzionalità **Crea nuova versione per file caricato (create.ver.new.content)**. Quando questa funzione è abilitata, viene creata una nuova versione per il file caricato. Per ulteriori informazioni, vedere la sezione [Crea nuova versione per il file caricato](../install-conf-guide/version-management.md#create-new-version-for-uploaded-file) nell&#39;articolo Gestione delle versioni.
 
 
 *Trascina e rilascia il file in una posizione diversa*: sono disponibili le opzioni per **Sovrascrivi file esistenti\(s\)**, **Sposta file\(s\) in una nuova posizione**.
@@ -117,7 +116,7 @@ Se si sceglie l&#39;opzione **Sovrascrivi file esistenti\(s\)**, il file caricat
 
 Se si sceglie l&#39;opzione **Sposta file\(s\) nel nuovo percorso**, il file esistente viene spostato nel percorso corrente e quindi sovrascritto con il file caricato. Lo spostamento di un file nella nuova posizione non interrompe i riferimenti esistenti da o verso il file.
 
-Con la sostituzione o lo spostamento dei file, se si sceglie di creare una versione dalla copia esistente, viene creata una nuova versione dalla copia di lavoro del documento. Il nuovo file viene sostituito nella posizione esistente o spostato nella nuova posizione.
+><i>Nota: verrà creata una nuova versione per il file caricato.</i> Il messaggio viene visualizzato quando l&#39;amministratore abilita la funzionalità **Crea nuova versione per file caricato (create.ver.new.content)**. Quando questa funzione è abilitata, viene creata una nuova versione per il file caricato. Per ulteriori informazioni, vedere la sezione [Crea nuova versione per il file caricato](../install-conf-guide/version-management.md#create-new-version-for-uploaded-file) nell&#39;articolo Gestione delle versioni.
 
 ## Spostare i file in blocco {#move-files-bulk}
 
@@ -146,9 +145,9 @@ Prima di eseguire il processo batch, è necessario considerare i punti seguenti:
 
 Per spostare i file in blocco, effettuare le seguenti operazioni:
 
-1. Seleziona il logo Adobe Experience Manager nella parte superiore e scegli **Strumenti**.
-1. Selezionare **Guide** dall&#39;elenco degli strumenti.
-1. Selezionare il riquadro dello strumento **Spostamento in blocco**.
+1. Select il logo Adobe Experience Manager nella parte superiore e scegli **Strumenti**.
+1. **Guide** di Select dall&#39;elenco degli strumenti.
+1. Select il riquadro dello strumento **Spostamento in blocco**.
 1. La pagina Bulk Move Tool (Strumento Spostamento di massa) viene visualizzata in base alla configurazione. Fornisci i seguenti dettagli nella pagina dello strumento **Sposta in blocco**:
 
    <details>
@@ -168,7 +167,7 @@ Per spostare i file in blocco, effettuare le seguenti operazioni:
 
    - **Percorso/i Source\**: specificare il percorso delle cartelle da spostare.
 
-     - Seleziona **Sfoglia cartella**  <img src="images/browse-folder-icon.svg" width="25"> per aprire la finestra di dialogo **Seleziona percorso**. Seleziona le cartelle da spostare e scegli **Seleziona** per completare il processo. Puoi selezionare più cartelle posizionate in posizioni diverse nel browser percorsi. Il percorso delle cartelle selezionate verrà mantenuto, consentendo di esaminarle o modificarle facilmente quando si riapre la finestra di dialogo.
+     - **Sfoglia cartella** di Select  <img src="images/browse-folder-icon.svg" width="25"> per aprire la finestra di dialogo **Percorso Select**. Select le cartelle da spostare e scegliere **Select** per completare la procedura. Puoi selezionare più cartelle posizionate in posizioni diverse nel browser percorsi. Il percorso delle cartelle selezionate verrà mantenuto, consentendo di esaminarle o modificarle facilmente quando si riapre la finestra di dialogo.
 
      - È inoltre possibile digitare o copiare e incollare il percorso di origine. Premi Invio per aggiungere la cartella all’elenco.
 
@@ -178,13 +177,13 @@ Per spostare i file in blocco, effettuare le seguenti operazioni:
 
    - **Percorso di destinazione**: specificare il percorso in cui spostare le cartelle di origine.
 
-     - Seleziona **Sfoglia cartella** <img src="images/browse-folder-icon.svg" width="25"> per aprire la finestra di dialogo Sfoglia file. Selezionare il percorso in cui si desidera spostare le cartelle di origine. e scegliere Seleziona per completare il processo.
+     - **Sfoglia cartella** di Select <img src="images/browse-folder-icon.svg" width="25"> per aprire la finestra di dialogo Sfoglia file. Select il percorso in cui si desidera spostare le cartelle di origine. e scegliere Select per completare il processo.
      - È inoltre possibile digitare o copiare e incollare il percorso di destinazione.
 
      La cartella selezionata viene visualizzata insieme al relativo percorso nella casella di testo.
 
 
-   - Seleziona **Spostamento in blocco**.
+   - Select **Spostamento in blocco**.
 
      Il sistema inizia lo spostamento dei file dal percorso di origine a quello di destinazione. Al termine del processo, a destra della pagina viene visualizzato un riepilogo del processo di spostamento.
 
@@ -217,7 +216,7 @@ Per spostare i file in blocco, effettuare le seguenti operazioni:
 
    - **Percorso/i Source\**: specificare il percorso delle cartelle da spostare.
 
-     - Seleziona **Sfoglia cartella**  <img src="images/browse-folder-icon.svg" width="25"> per aprire la finestra di dialogo **Seleziona percorso**. Seleziona le cartelle da spostare e scegli **Seleziona** per completare il processo. Puoi selezionare più cartelle posizionate in posizioni diverse nel browser percorsi. Il percorso delle cartelle selezionate verrà mantenuto, consentendo di esaminarle o modificarle facilmente quando si riapre la finestra di dialogo.
+     - **Sfoglia cartella** di Select  <img src="images/browse-folder-icon.svg" width="25"> per aprire la finestra di dialogo **Percorso Select**. Select le cartelle da spostare e scegliere **Select** per completare la procedura. Puoi selezionare più cartelle posizionate in posizioni diverse nel browser percorsi. Il percorso delle cartelle selezionate verrà mantenuto, consentendo di esaminarle o modificarle facilmente quando si riapre la finestra di dialogo.
 
      - È inoltre possibile digitare o copiare e incollare il percorso di origine. Premi Invio per aggiungere la cartella all’elenco.
 
@@ -227,12 +226,12 @@ Per spostare i file in blocco, effettuare le seguenti operazioni:
 
    - **Percorso di destinazione**: specificare il percorso in cui spostare le cartelle di origine.
 
-     - Seleziona **Sfoglia cartella** <img src="images/browse-folder-icon.svg" width="25"> per aprire la finestra di dialogo Sfoglia file. Selezionare il percorso in cui si desidera spostare le cartelle di origine. e scegliere Seleziona per completare il processo.
+     - **Sfoglia cartella** di Select <img src="images/browse-folder-icon.svg" width="25"> per aprire la finestra di dialogo Sfoglia file. Select il percorso in cui si desidera spostare le cartelle di origine. e scegliere Select per completare il processo.
      - È inoltre possibile digitare o copiare e incollare il percorso di destinazione.
 
        La cartella selezionata viene visualizzata insieme al relativo percorso nella casella di testo.
 
-   - Seleziona **Spostamento in blocco**.
+   - Select **Spostamento in blocco**.
 
      Il sistema inizia lo spostamento dei file dal percorso di origine a quello di destinazione. Al termine del processo, a destra della pagina viene visualizzato un riepilogo del processo di spostamento.
      ![](images/bulk-move-summary-non-uuid.png){width="650" align="center"}
@@ -264,7 +263,7 @@ Per cercare contenuto DITA nell&#39;archivio Adobe Experience Manager, effettuar
 
    ![](images/dita-element-search.png){width="450" align="center"}
 
-1. *\(Facoltativo\)* Nel campo **Seleziona directory di ricerca**, cercare il percorso in cui si desidera eseguire la ricerca.
+1. *\(Facoltativo\)* Nel campo **Directory di ricerca di Select**, cercare il percorso in cui si desidera eseguire la ricerca.
 
 1. Nel filtro **Elemento DITA**, specificare **Nome elemento**, **Attributo** e un valore che si desidera cercare. Ad esempio, per cercare documenti con l&#39;elemento `author` di `@type` creatore, è necessario fornire le informazioni come mostrato nella schermata seguente:
 
@@ -287,7 +286,7 @@ Per cercare i file in base al loro stato di estrazione, effettuare le seguenti o
 
 1. Apri l’interfaccia utente di Assets.
 
-1. Seleziona **Filtro** nella barra a sinistra.
+1. Filtro **Filtro** Select nella barra a sinistra.
 1. Immetti la parola chiave da cercare nella barra di ricerca.
 1. Applica i filtri richiesti dalla barra a sinistra.
 
@@ -353,7 +352,7 @@ Per visualizzare e gestire la cronologia delle versioni e le etichette di un fil
 
    ![](images/version-management-non-dita-files-editor.png){width="650" align="center"}
 
-3. Seleziona il menu a discesa **Menu** dalla barra degli strumenti e scegli una delle seguenti opzioni:
+3. Select il menu a discesa **Menu** nella barra degli strumenti e scegliere una delle opzioni seguenti:
 
    - **Cronologia versioni**: apre la finestra di dialogo Cronologia versioni, in cui è possibile visualizzare le versioni disponibili del file, insieme alle etichette e ai commenti associati. Puoi confrontare le versioni e ripristinare una versione precedente.
 
@@ -368,7 +367,7 @@ Per visualizzare e gestire la cronologia delle versioni e le etichette di un fil
 Per visualizzare la cronologia delle versioni di un file non DITA, effettuare le seguenti operazioni:
 
 1. Accedi al file nell&#39;**interfaccia utente di Assets**.
-1. Selezionare il file per il quale si desidera visualizzare la cronologia delle versioni.
+1. Select il file per il quale si desidera visualizzare la cronologia delle versioni.
 1. Nella barra a sinistra, seleziona **Cronologia versioni** e quindi una versione.
 1. In Cronologia versioni è inoltre possibile visualizzare le miniature delle diverse versioni.
 
