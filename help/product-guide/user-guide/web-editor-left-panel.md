@@ -64,7 +64,7 @@ Il pannello sinistro consente di accedere alle seguenti funzioni:
 - [Contenuto riutilizzabile](#reusable-content)
 - [Struttura](#outline)
 
-Alcune delle funzionalità nel pannello a sinistra sono disponibili nella sezione **Altro**. Selezionare l&#39;icona Altro ![](images/Smock_MoreSmallList_18_N.svg) per accedere alle funzionalità seguenti:
+Alcune delle funzionalità nel pannello a sinistra sono disponibili nella sezione **Altro**. Select l&#39;icona Altro ![](images/Smock_MoreSmallList_18_N.svg) per accedere alle seguenti funzioni:
 
 - [Glossario](#glossary)
 - [Condizioni](#conditions)
@@ -101,13 +101,13 @@ Per impostazione predefinita, è possibile visualizzare i file in base ai titoli
 
 >[!NOTE]
 >
-> In qualità di amministratore, puoi anche scegliere di visualizzare l’elenco dei file in base ai nomi dei file nell’Editor. Selezionare l&#39;opzione **Nome file** nella sezione **Configurazione di visualizzazione dei file dell&#39;editor** in **Preferenze utente**.
+> In qualità di amministratore, puoi anche scegliere di visualizzare l’elenco dei file in base ai nomi dei file nell’Editor. Select l&#39;opzione **Nome file** in **Configurazione di visualizzazione file editor** sezione in **Preferenze utente**.
 
 <details>
     <summary> Crea una nuova raccolta </summary>
 
 
-Per creare una nuova raccolta, seleziona l&#39;icona + accanto al pannello Raccolte per visualizzare la finestra di dialogo **Nuova raccolta**:
+Per creare una nuova raccolta, Select l&#39;icona + accanto al pannello Raccolte per visualizzare la finestra di dialogo **Nuova raccolta**:
 
 ![](images/favorite-new-collection.PNG){width="300"}
 
@@ -167,7 +167,7 @@ Quando selezioni l’icona Archivio, ottieni un elenco di file e cartelle dispon
 
 >[!NOTE]
 >
-> In qualità di amministratore, puoi anche scegliere di visualizzare l’elenco dei file in base ai nomi dei file nell’Editor. Selezionare l&#39;opzione **Nome file** nella sezione **Configurazione di visualizzazione dei file dell&#39;editor** in **Preferenze utente**.
+> In qualità di amministratore, puoi anche scegliere di visualizzare l’elenco dei file in base ai nomi dei file nell’Editor. Select l&#39;opzione **Nome file** nella sezione **Configurazione di visualizzazione dei file dell&#39;editor** in **Preferenze utente**.
 
 Vengono caricati 75 file alla volta. Ogni volta che si seleziona **Carica altri**... vengono caricati 75 file e il pulsante non viene più visualizzato quando tutti i file sono elencati. Questo caricamento batch è efficiente e consente di accedere ai file più rapidamente rispetto al caricamento di tutti i file esistenti in una cartella.
 
@@ -177,7 +177,7 @@ Puoi passare facilmente al file richiesto all’interno di DAM e aprirlo nell’
 la visualizzazione del video. Nel menu di scelta rapida sono inoltre disponibili le opzioni per il download, la modifica della riproduzione
 o di visualizzare immagini nell&#39;immagine.
 
-Selezionare una mappa e premere Invio o fare doppio clic per aprirla nella **vista mappa**. Per ulteriori dettagli, visualizza la descrizione della funzione **Vista mappa** nel pannello a sinistra. Selezionare un argomento e premere Invio o fare doppio clic per aprirlo nell&#39;[area di modifica dei contenuti](./web-editor-content-editing-area.md). La possibilità di navigare e aprire un file direttamente dall’editor consente di risparmiare tempo e di aumentare la produttività.
+Select una mappa e premi Invio o fai doppio clic per aprirla nella **vista mappa**. Per ulteriori dettagli, visualizza la descrizione della funzione **Vista mappa** nel pannello a sinistra. Select un argomento e premere Invio o fare doppio clic per aprirlo nell&#39;[area di modifica dei contenuti](./web-editor-content-editing-area.md). La possibilità di navigare e aprire un file direttamente dall’editor consente di risparmiare tempo e di aumentare la produttività.
 
 
 
@@ -190,7 +190,7 @@ L’editor fornisce filtri migliorati per la ricerca di testo. È possibile cerc
 
 *Applicare i filtri per cercare i file contenenti il testo`personal spaceship.`*
 
-Seleziona l&#39;icona **Ricerca filtro** \(![Icona filtro di ricerca](images/filter-search-icon.svg)\) per aprire il popup Filtro.
+Select l&#39;icona **Ricerca filtro** \(![Icona filtro di ricerca](images/filter-search-icon.svg)\) per aprire il popup Filtro.
 
 >[!NOTE]
 >
@@ -212,7 +212,7 @@ Per filtrare i file e limitare la ricerca nell’archivio Adobe Experience Manag
 
 **Filtro avanzato**
 
-Seleziona l&#39;icona **Filtro avanzato** ![icona filtro avanzato](images/advanced-filter-gear-icon.svg)per visualizzare la finestra di dialogo **Filtro avanzato**.
+Select l&#39;icona **Filtro avanzato** ![icona filtro avanzato](images/advanced-filter-gear-icon.svg)per visualizzare la finestra di dialogo **Filtro avanzato**.
 
 Puoi visualizzare le seguenti opzioni nelle schede **Generale** e **Avanzate**.
 
@@ -225,11 +225,11 @@ Puoi visualizzare le seguenti opzioni nelle schede **Generale** e **Avanzate**.
 
 È sincronizzato con la casella di ricerca nella finestra del repository. Se ad esempio si digita `general purpose` nella casella di ricerca nel pannello del repository, verrà visualizzato anche nella finestra di dialogo **Filtro avanzato** e viceversa.
 
-- **Cerca in**: selezionare il percorso in cui si desidera eseguire la ricerca nei file presenti nell&#39;archivio di Adobe Experience Manager.
+- **Cerca in**: Select il percorso in cui si desidera eseguire la ricerca nei file presenti nell&#39;archivio Adobe Experience Manager.
 - **File DITA**: è possibile cercare tutti i **argomenti DITA** e le **mappe DITA** presenti nel percorso selezionato. Questi sono selezionati per impostazione predefinita.
 - **File non DITA**: è possibile cercare **File Ditaval**, **File immagine**, **File multimediali**, **Documenti** e **JSON** nel percorso selezionato.
 - **Bloccato da**: visualizza un elenco di utenti. L’elenco viene impaginato e caricato in modo asincrono, mostrando un set limitato di utenti alla volta e recuperandone altri durante lo scorrimento o la navigazione. Ciò migliora la velocità di caricamento e le prestazioni complessive, soprattutto quando si lavora con un numero elevato di utenti.
-- **Modificato dopo** / **Modificato prima di**: filtra il contenuto in base alla data di modifica. Seleziona un intervallo di date dal calendario o scegli una delle seguenti opzioni per l’intervallo di tempo:
+- **Modificato dopo** / **Modificato prima di**: filtra il contenuto in base alla data di modifica. Select un intervallo di date dal calendario o scegli una delle seguenti opzioni relative all’intervallo di tempo:
   - Nelle ultime due ore
   - Nell&#39;ultima settimana
   - Nell&#39;ultimo mese
@@ -239,13 +239,13 @@ Puoi visualizzare le seguenti opzioni nelle schede **Generale** e **Avanzate**.
 **Avanzate**
 
 - **Elementi DITA**: è inoltre possibile cercare valori specifici negli attributi degli elementi DITA specificati.
-  - Selezionare **Aggiungi elemento** per aggiungere elementi, attributi e valori.
+  - Select **Aggiungi elemento** per aggiungere elementi, attributi e valori.
   - Applica i filtri selezionati.
 
-- Selezionare **Cancella tutto** per cancellare tutti i filtri applicati.
+- Select **Cancella tutto** per cancellare tutti i filtri applicati.
 
 
-- Seleziona l&#39;icona **Chiudi filtro** ![Chiudi icona](images/close-icon.svg) per chiudere il filtro e tornare alla visualizzazione struttura dell&#39;archivio.
+- Select l&#39;icona **Chiudi filtro** ![chiudi icona](images/close-icon.svg) per chiudere il filtro e tornare alla visualizzazione struttura dell&#39;archivio.
 
   >[!NOTE]
   >
@@ -271,7 +271,7 @@ Puoi eseguire le seguenti azioni utilizzando il menu Opzioni disponibile per una
 
 Passaggi per creare un nuovo argomento:
 
-1. Seleziona **Nuovo** > **Argomento**.
+1. Select **Nuovo** > **Argomento**.
 1. Viene visualizzata la finestra di dialogo **Nuovo argomento**.
 
    ![](images/create-topic-dialog.png){width="300"}
@@ -292,7 +292,7 @@ Passaggi per creare un nuovo argomento:
 
 Passaggi per creare una nuova mappa DITA:
 
-1. Selezionare **Nuovo** > **Mappa DITA**.
+1. Mappa DITA **Nuova** > **Select**.
 2. Viene visualizzata la finestra di dialogo **Nuova mappa**.
 
    ![](images/create-map-dialog.png){width="300"}
@@ -310,7 +310,7 @@ Passaggi per creare una nuova mappa DITA:
 
 Passaggi per creare una nuova cartella:
 
-1. Selezionare **Nuovo** > **Cartella**.
+1. Select **Nuovo** > **Cartella**.
 2. Viene visualizzata la finestra di dialogo **Nuova cartella**.
 
    ![](images/new-folder-dialog_cs.png){width="300"}
@@ -326,7 +326,7 @@ Passaggi per creare una nuova cartella:
 
   ![](images/upload-assets.png){width="300"}
 
-  Puoi selezionare una cartella in cui desideri caricare il file e visualizzare anche un’anteprima dell’immagine. Se si desidera rinominare il file, è possibile farlo nella casella di testo Nome file. Seleziona **Carica** per completare il processo di caricamento dei file. Se hai trascinato e rilasciato un file di immagine su un argomento, il file di immagine viene aggiunto all’articolo e caricato.
+  Puoi selezionare una cartella in cui desideri caricare il file e visualizzare anche un’anteprima dell’immagine. Se si desidera rinominare il file, è possibile farlo nella casella di testo Nome file. **Carica** Select per completare il processo di caricamento dei file. Se hai trascinato e rilasciato un file di immagine su un argomento, il file di immagine viene aggiunto all’articolo e caricato.
 
   Se l&#39;amministratore ha abilitato l&#39;opzione UUID in *XMLEditorConfig*, l&#39;UUID dell&#39;immagine caricata verrà visualizzato nella proprietà **Source**.
 
@@ -401,7 +401,7 @@ Di seguito sono illustrate le varie opzioni del menu Opzioni:
 
 - **Modifica**: apri il file per la modifica. Nel caso di un file .ditamap/.bookmap, viene aperto nell&#39;[Editor mappe](map-editor-advanced-map-editor.md#) per la modifica.
 
-- **Modifica in ossigeno**: selezionare questa opzione per modificare il file selezionato nel plug-in del connettore di ossigeno. Il file viene aperto per la modifica.
+- **Modifica in ossigeno**: Select questa opzione per modificare il file selezionato nel plug-in del connettore di ossigeno. Il file viene aperto per la modifica.
 
   >[!NOTE]
   >
@@ -421,7 +421,7 @@ Di seguito sono illustrate le varie opzioni del menu Opzioni:
 - **Duplicato**: utilizzare questa opzione per creare un duplicato o una copia del file selezionato. Puoi anche rinominare il file duplicato nel prompt Duplica risorsa. Per impostazione predefinita, il file viene creato con il suffisso \(come nomefile\_1.extension\). Il titolo del file rimane invariato rispetto al file di origine e il nuovo file inizia con la versione 1.0. Tutti i riferimenti, i tag e i metadati vengono copiati mentre le baseline non vengono copiate nel file duplicato.
 
 - **Sposta in**: utilizzare questa opzione per spostare il file selezionato in un&#39;altra cartella.
-  - È possibile digitare il nome della cartella di destinazione oppure scegliere **Seleziona percorso** per selezionare la cartella di destinazione.
+  - È possibile digitare il nome della cartella di destinazione oppure scegliere **Percorso Select** per selezionare la cartella di destinazione.
   - È possibile spostare un file di qualsiasi tipo in qualsiasi destinazione all&#39;interno della cartella Contenuto.
   - Due file non possono avere lo stesso nome. Pertanto, non è possibile spostare un file in una cartella in cui esiste già un file con lo stesso nome.
 
@@ -532,7 +532,7 @@ Per impostazione predefinita, è possibile visualizzare i file in base ai titoli
 
 >[!NOTE]
 >
->In qualità di amministratore, puoi anche scegliere di visualizzare il nome del file della mappa principale che è attualmente aperto nella vista mappa. Selezionare l&#39;opzione **Nome file** della sezione **Configurazione di visualizzazione dei file dell&#39;editor** in **Preferenze utente**.
+>In qualità di amministratore, puoi anche scegliere di visualizzare il nome del file della mappa principale che è attualmente aperto nella vista mappa. Select l&#39;opzione **Nome file** della sezione **Configurazione di visualizzazione dei file dell&#39;editor** in **Preferenze utente**.
 
 
 Quando apri una mappa nella vista mappa, il titolo della mappa corrente viene visualizzato al centro della barra della scheda. Se il titolo è troppo lungo, vengono visualizzati dei puntini di sospensione e puoi anche passare il puntatore del mouse sul titolo per visualizzare il titolo completo nella descrizione comando.
@@ -555,7 +555,7 @@ Potete eseguire le seguenti operazioni utilizzando il menu Opzioni (Options) del
 
 - **Modifica**: apri il file mappa per la modifica nell&#39;editor mappa.
 
-- **Seleziona tutti**: seleziona tutti i file nella mappa.
+- **Select all**: Select tutti i file nella mappa.
 
 - **Cancella selezione**: deseleziona i file selezionati nella mappa.
 
@@ -587,13 +587,13 @@ Potete eseguire le seguenti operazioni utilizzando il menu Opzioni (Options) del
   >[!NOTE]
   >
   > Questa funzione è attivata per impostazione predefinita. Se preferisci non utilizzare questa funzione nel tuo ambiente, contatta il team Customer Success.
-- **Scarica mappa**: selezionare questa opzione per aprire la finestra di dialogo **Scarica mappa**.
+- **Scarica mappa**: Select questa opzione per aprire la finestra di dialogo **Scarica mappa**.
 
   Nella finestra di dialogo **Scarica mappa** puoi scegliere le seguenti opzioni:
 
-  **Usa baseline**: selezionare questa opzione per ottenere un elenco delle baseline create per la mappa DITA. Per scaricare il file mappa e il relativo contenuto in base a una baseline specifica, selezionare la baseline dall&#39;elenco a discesa. Per ulteriori dettagli sull&#39;utilizzo delle baseline, visualizzare [Utilizzo delle baseline](./generate-output-use-baseline-for-publishing.md).
+  **Usa baseline**: Select questa opzione per ottenere un elenco delle baseline create per la mappa DITA. Per scaricare il file mappa e il relativo contenuto in base a una baseline specifica, selezionare la baseline dall&#39;elenco a discesa. Per ulteriori dettagli sull&#39;utilizzo delle baseline, visualizzare [Utilizzo delle baseline](./generate-output-use-baseline-for-publishing.md).
 
-  **Flatten File Hierarchy**: selezionare questa opzione per salvare tutti gli argomenti e i file multimediali di riferimento in un&#39;unica cartella.
+  **Flatten File Hierarchy**: Select questa opzione consente di salvare tutti gli argomenti e i file multimediali a cui si fa riferimento in un&#39;unica cartella.
 
   È inoltre possibile scaricare il file mappa senza selezionare alcuna opzione. In tal caso, vengono scaricate le ultime versioni persistenti degli argomenti e dei file multimediali a cui si fa riferimento.
 
@@ -601,7 +601,7 @@ Potete eseguire le seguenti operazioni utilizzando il menu Opzioni (Options) del
 
   Se la mappa è pronta per il download, riceverai una notifica di pronto per il download. Se il download non riesce, viene inviata la notifica che indica che il download della mappa non è riuscito.
 
-  Puoi accedere al collegamento per il download dalla casella in entrata delle notifiche Adobe Experience Manager. Seleziona la notifica della mappa generata nella casella in entrata per scaricare la mappa in formato .zip.
+  Puoi accedere al collegamento per il download dalla casella in entrata delle notifiche Adobe Experience Manager. Select la notifica della mappa generata nella casella in entrata per scaricare la mappa in formato .zip.
 
   >[!NOTE]
   >
@@ -661,12 +661,12 @@ Per impostazione predefinita, è possibile visualizzare i file in base ai titoli
 
 >[!NOTE]
 >
-> In qualità di amministratore, puoi anche scegliere di visualizzare l’elenco dei file in base ai nomi dei file nell’Editor. Selezionare l&#39;opzione **Nome file** della sezione **Configurazione di visualizzazione dei file dell&#39;editor** in **Preferenze utente**.
+> In qualità di amministratore, puoi anche scegliere di visualizzare l’elenco dei file in base ai nomi dei file nell’Editor. Select l&#39;opzione **Nome file** della sezione **Configurazione di visualizzazione dei file dell&#39;editor** in **Preferenze utente**.
 
 Per aggiungere un file DITA al pannello Contenuto riutilizzabile, utilizzare uno dei metodi seguenti:
 
-- Selezionare l&#39;icona **+** accanto a Contenuto riutilizzabile per aprire la finestra di dialogo **Seleziona file**.
-- Selezionare il file da aggiungere, quindi scegliere **Seleziona**. Puoi anche cercare file specifici utilizzando l’opzione di ricerca del filtro. Per ulteriori dettagli, visualizzare [Altre funzionalità nell&#39;editor](./web-editor-other-features.md).
+- Select l&#39;icona **+** accanto a Contenuto riutilizzabile per aprire la finestra di dialogo **File Select**.
+- Select il file da aggiungere, quindi scegliere **Select**. Puoi anche cercare file specifici utilizzando l’opzione di ricerca del filtro. Per ulteriori dettagli, visualizzare [Altre funzionalità nell&#39;editor](./web-editor-other-features.md).
 
 
 
@@ -699,7 +699,7 @@ Per inserire contenuto dal pannello Contenuto riutilizzabile, utilizzate uno dei
 
   >[!NOTE]
   >
-  > Selezionare un file, quindi selezionare **Anteprima** dal menu **Opzioni** per visualizzare l&#39;anteprima del file senza aprirlo. È inoltre possibile visualizzare in anteprima i riferimenti presenti in un argomento. L&#39;ID di riferimento viene visualizzato nella finestra.
+  > Select un file, quindi selezionare **Anteprima** dal menu **Opzioni** per visualizzare l&#39;anteprima del file senza aprirlo. È inoltre possibile visualizzare in anteprima i riferimenti presenti in un argomento. L&#39;ID di riferimento viene visualizzato nella finestra.
   >
   > L&#39;opzione **Anteprima** è disponibile anche nel menu **Opzioni** di un elemento, che offre un&#39;anteprima rapida dell&#39;elemento prima di inserirlo.
 
@@ -776,8 +776,8 @@ Per inserire un termine dal glossario, è sufficiente trascinare la voce dal pan
 Per cercare termini di testo e sostituirli con abbreviazioni del glossario, effettuare le seguenti operazioni:
 
 1. Aprire l&#39;argomento o la mappa DITA in cui si desidera cercare e convertire il testo o i termini.
-1. Selezionare il pannello glossario per visualizzare i termini del glossario presenti nella mappa principale. È possibile trascinare questi termini per aggiungerli all&#39;argomento aperto.
-1. Selezionare lo strumento **Punto attivo** \( ![](images/hotspot-icon.svg)\) nel pannello Glossario per cercare e convertire termini di testo specifici in abbreviazioni di glossario collegate. Inoltre, viceversa, è possibile utilizzarlo per cercare abbreviazioni del glossario e convertirle in termini di testo.
+1. Select il pannello glossario per visualizzare i termini del glossario presenti nella mappa principale. È possibile trascinare questi termini per aggiungerli all&#39;argomento aperto.
+1. Select lo strumento **Punto attivo** \( ![](images/hotspot-icon.svg)\) nel pannello Glossario per cercare e convertire termini di testo specifici in abbreviazioni di glossario collegate. Inoltre, viceversa, è possibile utilizzarlo per cercare abbreviazioni del glossario e convertirle in termini di testo.
 
 </details>
 
@@ -787,7 +787,7 @@ Per cercare termini di testo e sostituirli con abbreviazioni del glossario, effe
 ![](images/glossary-hotspot-tool.png){width="300"}
 
 
-- **Tasti glossario**: Selezionare i tasti del glossario dalla mappa DITA che si desidera utilizzare per la ricerca nell&#39;argomento selezionato. I tasti selezionati verranno visualizzati di seguito. È possibile rimuovere una chiave selezionata selezionando l&#39;icona **Rimuovi**.
+- **Tasti glossario**: Select i tasti del glossario della mappa DITA che si desidera utilizzare per la ricerca nell&#39;argomento selezionato. I tasti selezionati verranno visualizzati di seguito. È possibile rimuovere una chiave selezionata selezionando l&#39;icona **Rimuovi**.
 
 - **Argomenti**: scegliere l&#39;**Argomento corrente** aperto nell&#39;editor, tutti i **Argomenti aperti** nella mappa corrente oppure la **Mappa corrente** modificata nell&#39;editor mappe per cercare i termini.
 - **Filtra argomenti per stato**: è possibile limitare la ricerca agli argomenti con lo stato del documento selezionato. Gli argomenti possono essere in stato Bozza, Modifica, In revisione, Approvato, Rivisto, Fine o in uno qualsiasi degli stati configurati dall’organizzazione.
@@ -798,11 +798,11 @@ Per cercare termini di testo e sostituirli con abbreviazioni del glossario, effe
   - **Converti solo la prima istanza**: se in un argomento sono presenti più istanze del termine cercato, viene convertita solo la prima istanza.
   - **Blocca il file prima della conversione**: il file cercato viene bloccato prima della conversione dei termini.
   - **Crea una nuova versione dopo la conversione**: viene creata una nuova versione dell&#39;argomento al termine della conversione dei termini.
-- Il pulsante **Avanti** viene visualizzato se si seleziona **Manualmente per ogni argomento**. Seleziona **Successivo** per convertire i termini di ogni argomento in base alle impostazioni selezionate. Richiede la conversione dei termini in ciascun argomento e passa al file successivo. Puoi scegliere di convertire un termine o saltarlo e passare al termine successivo.
+- Il pulsante **Avanti** viene visualizzato se si seleziona **Manualmente per ogni argomento**. Select **Avanti** per convertire i termini di ogni argomento in base alle impostazioni selezionate. Richiede la conversione dei termini in ciascun argomento e passa al file successivo. Puoi scegliere di convertire un termine o saltarlo e passare al termine successivo.
 
   ![](images/manual-convert-skip.png){width="300"}
 
-- Il pulsante **Converti** viene visualizzato se si seleziona **Automaticamente per tutti gli argomenti**. Selezionare **Converti** per convertire tutti i termini presenti nel documento in abbreviazioni di glossario collegate.
+- Il pulsante **Converti** viene visualizzato se si seleziona **Automaticamente per tutti gli argomenti**. Select **Converti** per convertire tutti i termini presenti nel documento in abbreviazioni di glossario collegate.
 
 Viene visualizzato un elenco di **argomenti aggiornati** con i termini convertiti e **argomenti con errore**. Passa il cursore del mouse sull’icona delle informazioni accanto ad Argomenti con errore per visualizzare i dettagli dell’errore.
 
@@ -1052,9 +1052,9 @@ Puoi anche modificare il valore dello schema dell&#39;oggetto utilizzando il men
 
 Per modificare il valore, effettua le seguenti operazioni:
 
-1. Selezionare un attributo dal menu a discesa **Attributo**.
+1. Select: attributo dal menu a discesa **Attributo**.
 1. Seleziona **Modifica**.
-1. Seleziona il valore richiesto dal menu a discesa **Valore**.
+1. Select il valore richiesto dal menu a discesa **Valore**.
 1. Seleziona **Aggiorna**.
 
 Puoi anche applicare valori a un attributo selezionando più valori dal menu a discesa.
@@ -1103,11 +1103,11 @@ I frammenti sono piccoli frammenti di contenuto che possono essere riutilizzati 
 
 Per aggiungere uno snippet, utilizzare uno dei metodi seguenti:
 
-1. Seleziona l&#39;icona **+** accanto a Snippet per aprire la finestra di dialogo **Nuovo snippet**.
+1. Per aprire la finestra di dialogo **Nuovo snippet**, Select visualizza l&#39;icona **+** accanto a Snippet.
 
    ![](images/snippet-new-dialog.png){width="300"}
 
-   Nella finestra di dialogo Nuovo snippet, specificate un titolo da visualizzare nel pannello Snippet, una descrizione, selezionate un formato (DITA o HTML) per il contenuto e fornite un codice del contenuto del frammento che desiderate creare. Seleziona **Crea** per salvare e creare lo snippet.
+   Nella finestra di dialogo Nuovo snippet, specificate un titolo da visualizzare nel pannello Snippet, una descrizione, selezionate un formato (DITA o HTML) per il contenuto e fornite un codice del contenuto del frammento che desiderate creare. Select **Crea** per salvare e creare lo snippet.
 
 2. Nell&#39;area di modifica del contenuto fare clic con il pulsante destro del mouse sulla breadcrumb dell&#39;elemento che si desidera utilizzare come frammento e scegliere **Crea frammento** dal menu di scelta rapida. Viene visualizzata la finestra di dialogo Nuovo frammento con il codice XML dell&#39;elemento selezionato popolato nel campo **Contenuto**. Immetti il **Titolo** e la **Descrizione** per lo snippet e seleziona **Crea** per salvare lo snippet.
 
@@ -1121,7 +1121,7 @@ Per aggiungere uno snippet, utilizzare uno dei metodi seguenti:
 
 Per inserire uno snippet, utilizzare uno dei metodi seguenti:
 
-- Selezionate uno snippet dal pannello Snippet e trascinatelo nella posizione desiderata nell&#39;argomento. Per perfezionare la vista, potete anche usare le opzioni filtro nella parte superiore del pannello Snippet:
+- Select uno snippet dal pannello Snippet e trascinarlo nella posizione desiderata nell&#39;argomento. Per perfezionare la vista, potete anche usare le opzioni filtro nella parte superiore del pannello Snippet:
 
   - **Mostra tutti i frammenti**: elenca tutti i frammenti disponibili, inclusi i formati DITA e HTML.
   - **Mostra solo snippet applicabili**: filtra l&#39;elenco in modo da visualizzare solo i frammenti rilevanti per l&#39;argomento o il contesto corrente. Ad esempio, se si sta lavorando su un argomento DITA, i frammenti di codice HTML verranno esclusi dall&#39;elenco per garantire l&#39;accuratezza contestuale.
@@ -1147,7 +1147,7 @@ Per impostazione predefinita, è possibile visualizzare i file in base ai titoli
 
 >[!NOTE]
 >
-> In qualità di amministratore, puoi anche scegliere di visualizzare l’elenco dei file nell’editor. Selezionare l&#39;opzione **Nome file** della sezione **Configurazione di visualizzazione dei file dell&#39;editor** in **Preferenze utente**.
+> In qualità di amministratore, puoi anche scegliere di visualizzare l’elenco dei file nell’editor. Select l&#39;opzione **Nome file** della sezione **Configurazione di visualizzazione dei file dell&#39;editor** in **Preferenze utente**.
 
 Per informazioni su come creare modelli personalizzati, visualizzare [Creare mappe in base a modelli personalizzati](./create-maps-customized-templates.md).
 
@@ -1181,7 +1181,7 @@ Per impostazione predefinita, è possibile visualizzare i file in base ai titoli
 
 >[!NOTE]
 >
-> In qualità di amministratore, puoi anche scegliere di visualizzare l’elenco dei nomi dei file nell’Editor. Selezionare l&#39;opzione **Nome file** della sezione **Configurazione di visualizzazione dei file dell&#39;editor** in **Preferenze utente**.
+> In qualità di amministratore, puoi anche scegliere di visualizzare l’elenco dei nomi dei file nell’Editor. Select l&#39;opzione **Nome file** della sezione **Configurazione di visualizzazione dei file dell&#39;editor** in **Preferenze utente**.
 
 La funzione Trova e sostituisci può essere utilizzata in due modalità distinte, a seconda dei requisiti:
 
@@ -1204,7 +1204,7 @@ Per eseguire la ricerca globale e sostituirla con la modalità Source, effettuar
 
 1. Apri il pannello **Trova e sostituisci** globale.
 1. Abilitare l&#39;opzione **Usa modalità origine**.
-1. Selezionare il menu a discesa **Percorso** e selezionare una delle opzioni seguenti per eseguire la ricerca.
+1. Select il menu a discesa **Percorso** e selezionare una delle opzioni seguenti per eseguire la ricerca.
 
    - **Percorso**: per eseguire una ricerca nel percorso selezionato
    - **Mappa**: per eseguire ricerche in una mappa specifica dall&#39;archivio o dalle raccolte
@@ -1219,7 +1219,7 @@ Per eseguire la ricerca globale e sostituirla con la modalità Source, effettuar
 
    - **Tipo di file**: scegliere il tipo di file; **Argomenti** e **Mappe** in cui si desidera cercare il testo
    - **Stato documento**: è possibile selezionare uno stato del documento tra le opzioni disponibili. Le opzioni dello stato del documento visualizzate derivano dai profili delle cartelle. Essi rappresentano il set combinato di tutti i possibili stati del documento in tali profili. Gli stati predefiniti includono In-review, Fatto (Done), Bozza (Draft), Approvato (Approved), Modifica (Edit) e Rivisto (Reviewed).
-   - **Ultima modifica**: filtra il contenuto in base alla data di modifica. Seleziona un intervallo di date dal calendario o scegli una delle seguenti opzioni per l’intervallo di tempo:
+   - **Ultima modifica**: filtra il contenuto in base alla data di modifica. Select un intervallo di date dal calendario o scegli una delle seguenti opzioni relative all’intervallo di tempo:
 
      - Nelle ultime 2 ore
      - Nell&#39;ultima settimana
@@ -1234,22 +1234,22 @@ Per eseguire la ricerca globale e sostituirla con la modalità Source, effettuar
 
    ![](images/search-icon.png){width="350"}
 
-1. Selezionare un file dall&#39;elenco dei risultati della ricerca. Il file viene aperto nella visualizzazione Source con il termine cercato evidenziato nel contenuto.
+1. Select un file dall&#39;elenco dei risultati della ricerca. Il file viene aperto nella visualizzazione Source con il termine cercato evidenziato nel contenuto.
 
 1. Immettere il termine da utilizzare come sostituto nel campo **Sostituisci con**. Per personalizzare la modalità di applicazione delle sostituzioni, fare clic sull&#39;icona **Impostazioni** accanto al campo e scegliere tra le opzioni disponibili.
 
-   - **Sostituisci file sbloccati**: selezionare questa opzione per consentire la sostituzione nei file sbloccati.
+   - **Sostituisci file sbloccati**: Select questa opzione per consentire la sostituzione nei file sbloccati.
 
-   - **Crea nuova versione dopo la sostituzione**: selezionare questa opzione se si desidera creare una nuova versione dell&#39;argomento in cui si sceglie di sostituire il testo. Puoi anche fornire commenti sulla versione che verranno aggiunti a ogni file aggiornato. Se non si seleziona questa opzione, le modifiche verranno salvate nella versione corrente dell&#39;argomento e non verrà creata alcuna nuova versione.
+   - **Crea nuova versione dopo la sostituzione**: Select questa opzione se si desidera creare una nuova versione dell&#39;argomento in cui si sceglie di sostituire il testo. Puoi anche fornire commenti sulla versione che verranno aggiunti a ogni file aggiornato. Se non si seleziona questa opzione, le modifiche verranno salvate nella versione corrente dell&#39;argomento e non verrà creata alcuna nuova versione.
 
    ![](images/replace-settings-source-mode.png){width="350"}
 
 
-1. Seleziona **Sostituisci occorrenza** per sostituire la stringa di ricerca attualmente evidenziata nell&#39;argomento o seleziona le frecce in alto e in basso per passare all&#39;occorrenza successiva o precedente del testo.
+1. Select **Sostituisci occorrenza** per sostituire la stringa di ricerca attualmente evidenziata nell&#39;argomento o selezionare le frecce superiore e inferiore per passare all&#39;occorrenza successiva o precedente del testo.
 
    ![](images/replace-occurrence.png){width="350"}
 
-1. Selezionare **Sostituisci tutto** per sostituire tutte le occorrenze della stringa cercata in tutti i file cercati con la stringa sostitutiva specificata in un&#39;unica operazione. Verrà visualizzata una notifica dopo la sostituzione di tutte le occorrenze.
+1. Select **Sostituisci tutto** per sostituire tutte le occorrenze della stringa cercata in tutti i file cercati con la stringa sostitutiva specificata in un&#39;unica operazione. Verrà visualizzata una notifica dopo la sostituzione di tutte le occorrenze.
 
    ![](images/replace-all.png){width="350"}
 
@@ -1289,7 +1289,7 @@ Per eseguire la ricerca globale e sostituirla con la modalità Source, effettuar
 Per eseguire la ricerca globale e sostituirla senza la modalità Source, effettuare le seguenti operazioni:
 
 1. Apri il pannello **Trova e sostituisci** globale.
-1. Selezionare il menu a discesa **Percorso** e scegliere una delle opzioni seguenti per eseguire la ricerca.
+1. Select il menu a discesa **Percorso** e scegliere una delle seguenti opzioni per eseguire la ricerca.
 
    - **Percorso**: per eseguire una ricerca nel percorso selezionato
    - **Mappa**: per eseguire ricerche in una mappa specifica dall&#39;archivio o dalle raccolte
@@ -1300,9 +1300,9 @@ Per eseguire la ricerca globale e sostituirla senza la modalità Source, effettu
 1. Immettere la stringa di ricerca nel campo **Trova**. Per limitare i risultati, selezionare l&#39;icona **Filtro** accanto al campo Trova e selezionare i seguenti filtri desiderati:
 
 
-   - **Solo parole intere**: selezionare questa opzione per cercare l&#39;intera stringa di ricerca. Ad esempio, se si immette nella stringa di ricerca, il risultato della ricerca restituirà tutti i file contenenti parole come over e overview. Se si desidera limitare la ricerca per restituire il termine specificato, selezionare questa opzione.
+   - **Solo parole intere**: Select questa opzione se si desidera cercare l&#39;intera stringa di ricerca. Ad esempio, se si immette nella stringa di ricerca, il risultato della ricerca restituirà tutti i file contenenti parole come over e overview. Se si desidera limitare la ricerca per restituire il termine specificato, selezionare questa opzione.
 
-   - **Includi riferimenti indiretti**: selezionare questa opzione se si desidera cercare la stringa nei riferimenti indiretti anche all&#39;interno della mappa DITA. Per impostazione predefinita, questa opzione è disabilitata, pertanto la ricerca viene eseguita solo sui riferimenti diretti.
+   - **Includi riferimenti indiretti**: Select questa opzione se si desidera eseguire ricerche nella stringa nei riferimenti indiretti anche all&#39;interno della mappa DITA. Per impostazione predefinita, questa opzione è disabilitata, pertanto la ricerca viene eseguita solo sui riferimenti diretti.
 
    ![](images/find-filters.png){width="350"}
 
@@ -1310,22 +1310,22 @@ Per eseguire la ricerca globale e sostituirla senza la modalità Source, effettu
 
    ![](images/search-icon.png){width="350"}
 
-1. Selezionare un file dall&#39;elenco dei risultati della ricerca. Il file viene aperto nella visualizzazione Autore nell’area di modifica del contenuto con il termine cercato evidenziato nel contenuto.
+1. Select un file dall&#39;elenco dei risultati della ricerca. Il file viene aperto nella visualizzazione Autore nell’area di modifica del contenuto con il termine cercato evidenziato nel contenuto.
 
 1. Immettere il termine da utilizzare come sostituto nel campo **Sostituisci con**. Per personalizzare la modalità di applicazione delle sostituzioni, fare clic sull&#39;icona **Impostazioni** accanto al campo e scegliere tra le opzioni disponibili.
 
-   - **Blocca il file prima di sostituirlo**: selezionare questa opzione se si desidera bloccare automaticamente un file prima di sostituire la stringa di ricerca. Questa impostazione è più rilevante nel caso in cui l’amministratore abbia abilitato la configurazione per bloccare un file prima della modifica. Con l’impostazione di back-end attivata, seleziona questa opzione. In questo modo, la finestra di dialogo relativa al blocco dei file non richiederà di bloccare ogni file prima di apportare qualsiasi modifica. Se non si seleziona questa opzione, prima di aprire un file per la modifica verrà visualizzato un messaggio.
+   - **Blocca il file prima di sostituirlo**: Select questa opzione se si desidera bloccare automaticamente un file prima di sostituire la stringa di ricerca. Questa impostazione è più rilevante nel caso in cui l’amministratore abbia abilitato la configurazione per bloccare un file prima della modifica. Con l’impostazione di back-end attivata, seleziona questa opzione. In questo modo, la finestra di dialogo relativa al blocco dei file non richiederà di bloccare ogni file prima di apportare qualsiasi modifica. Se non si seleziona questa opzione, prima di aprire un file per la modifica verrà visualizzato un messaggio.
 
-   - **Crea nuova versione dopo la sostituzione**: selezionare questa opzione se si desidera creare una nuova versione dell&#39;argomento in cui si sceglie di sostituire il testo. Puoi anche fornire commenti sulla versione che verranno aggiunti a ogni file aggiornato. Se non si seleziona questa opzione, le modifiche verranno salvate nella versione corrente dell&#39;argomento e non verrà creata alcuna nuova versione.
+   - **Crea nuova versione dopo la sostituzione**: Select questa opzione se si desidera creare una nuova versione dell&#39;argomento in cui si sceglie di sostituire il testo. Puoi anche fornire commenti sulla versione che verranno aggiunti a ogni file aggiornato. Se non si seleziona questa opzione, le modifiche verranno salvate nella versione corrente dell&#39;argomento e non verrà creata alcuna nuova versione.
 
    ![](images/replace-settings.png){width="350"}
 
 
-1. Seleziona **Sostituisci occorrenza** per sostituire la stringa di ricerca attualmente evidenziata nell&#39;argomento o seleziona le frecce in alto e in basso per passare all&#39;occorrenza successiva o precedente del testo
+1. Select **Sostituisci occorrenza** per sostituire la stringa di ricerca attualmente evidenziata nell&#39;argomento o selezionare le frecce superiore e inferiore per passare all&#39;occorrenza successiva o precedente del testo
 
    ![](images/replace-occurrence.png){width="350"}
 
-1. Selezionare **Sostituisci tutto** per sostituire tutte le occorrenze del termine ricercato in un unico file con il termine sostitutivo in un&#39;unica operazione. Dopo la sostituzione di tutte le occorrenze nel file selezionato, verrà visualizzata una notifica.
+1. Select **Sostituisci tutto** per sostituire tutte le occorrenze del termine cercato in un singolo file con il termine sostitutivo in un&#39;unica operazione. Dopo la sostituzione di tutte le occorrenze nel file selezionato, verrà visualizzata una notifica.
 
    >[!NOTE]
    >
@@ -1363,7 +1363,7 @@ Nel pannello Revisione vengono visualizzate le attività di revisione. Per impos
 
 >[!NOTE]
 >
-> In qualità di amministratore, puoi anche scegliere di visualizzare l’elenco dei file in base ai nomi dei file nell’Editor. Selezionare l&#39;opzione **Nome file** della sezione **Configurazione di visualizzazione dei file dell&#39;editor** in **Preferenze utente**.
+> In qualità di amministratore, puoi anche scegliere di visualizzare l’elenco dei file in base ai nomi dei file nell’Editor. Select l&#39;opzione **Nome file** della sezione **Configurazione di visualizzazione dei file dell&#39;editor** in **Preferenze utente**.
 
 In qualità di autore, puoi indirizzare i commenti in un argomento utilizzando l’Editor.
 
@@ -1373,10 +1373,10 @@ In qualità di autore, puoi indirizzare i commenti in un argomento utilizzando l
 
 Per visualizzare i commenti di revisione nelle attività di revisione attive presenti nei progetti, effettuare le seguenti operazioni:
 
-1. Seleziona Revisione nel pannello a sinistra. Viene aperto il pannello **Rivedi**.  Vengono visualizzati tutti i progetti di revisione e le attività di revisione attive all&#39;interno dei progetti di revisione di cui fai parte.
+1. Revisione Select nel pannello a sinistra. Viene aperto il pannello **Rivedi**.  Vengono visualizzati tutti i progetti di revisione e le attività di revisione attive all&#39;interno dei progetti di revisione di cui fai parte.
 
    ![](images/web-editor-review-panel.png){width="300"}
-1. Selezionare un progetto di revisione e quindi selezionare un&#39;attività di revisione dall&#39;elenco per aprirla.
+1. Select un progetto di revisione e quindi selezionare un&#39;attività di revisione dall&#39;elenco per aprirla.
 1. È possibile selezionare l&#39;icona **Apri dashboard progetti** per aprire il progetto nella console **Progetti**.
 
    ![](images/web-editor-project-dashboard.png){width="300"}
@@ -1385,7 +1385,7 @@ Per visualizzare i commenti di revisione nelle attività di revisione attive pre
 
    - Immetti il termine o il testo da cercare nel titolo del progetto. Quindi premere Invio per eseguire la ricerca. Ad esempio, puoi cercare tutti i progetti il cui titolo contiene il termine &quot;spazio&quot;.
 
-   - Selezionare ![](images/filter-search-icon.svg) per aprire la finestra di dialogo **Filtro**. Puoi selezionare tutti o solo progetti specifici. I progetti selezionati sono elencati nel pannello **Rivedi**.
+   - Select ![](images/filter-search-icon.svg) per aprire la finestra di dialogo **Filtro**. Puoi selezionare tutti o solo progetti specifici. I progetti selezionati sono elencati nel pannello **Rivedi**.
 
      ![](images/active-review-select-project.png){width="300"}
 
