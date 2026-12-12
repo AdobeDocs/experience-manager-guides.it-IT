@@ -19,7 +19,7 @@ In questa sessione scoprirai come utilizzare le API di AEM Guides per automatizz
 
 ## Registrazione sessione
 
->[!VIDEO](https://video.tv.adobe.com/v/3509172/java-api-guides-api-rest-api)
+>[!VIDEO](https://video.tv.adobe.com/v/3509178?captions=ita)
 
 ## In evidenza
 
