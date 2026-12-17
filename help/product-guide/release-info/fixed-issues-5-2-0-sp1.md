@@ -14,9 +14,9 @@ feature_v2:
 role_v2:
   - id: f8a45b24-4be7-4f1b-909b-60d06b483a20
     internal-label: Leader
-source-git-commit: 429d2abf0aad8722ac30c08c9c9d134be0759ff4
+source-git-commit: 01a88b2120f156893f2346b5ee1a668b54936fb1
 workflow-type: tm+mt
-source-wordcount: '1181'
+source-wordcount: '1257'
 ht-degree: 0%
 ---
 # Sono stati risolti i problemi nella versione 5.2.0 Service Pack 1 (settembre 2026)
@@ -70,6 +70,11 @@ Informazioni sulle [istruzioni di aggiornamento per la versione 5.2.0 Service Pa
 - Se si utilizza `scope="external"` come riferimento al contenuto DAM in un argomento o in una mappa, il percorso relativo della risorsa viene sostituito da un GUID. (GUIDES-35605)
 - Per il contenuto creato prima della migrazione UUID, il download di una mappa con le opzioni **Mantieni gerarchia file** e **Usa nome file effettivo** selezionate converte in modo errato i valori `href` di `topicref`, `xref` e `conref` elementi con `scope="external"` in nomi di file basati su GUID invece di mantenere i relativi percorsi di file originali. Di conseguenza, i riferimenti esterni vengono interrotti. (GUIDES-46526)
 - Quando si caricano le risorse tramite l’interfaccia utente di Assets, lo stato di caricamento non viene visualizzato. (GUIDES-7207)
+
+## Connettore ossigeno
+
+- Quando si apre una mappa DITA di grandi dimensioni in Oxygen XML Author utilizzando il connettore AEM Guides UUID, l&#39;ossigeno non risponde e il check-out della mappa richiede più tempo del previsto. (GUIDES-13646)
+- Quando si crea un file aperto tramite il connettore AEM Guides UUID in Oxygen XML Author, nel selettore attributi vengono visualizzati solo i valori degli attributi del profilo di cartella globale. I valori definiti nel profilo a livello di cartella applicato alla cartella del file non vengono visualizzati. (GUIDES-62204)
 
 ## Problemi noti
 
