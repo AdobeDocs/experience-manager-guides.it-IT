@@ -14,9 +14,9 @@ feature_v2:
 role_v2:
   - id: f8a45b24-4be7-4f1b-909b-60d06b483a20
     internal-label: Leader
-source-git-commit: a3144f0078b2073289043befacc5e2358b9c0e02
+source-git-commit: 01a88b2120f156893f2346b5ee1a668b54936fb1
 workflow-type: tm+mt
-source-wordcount: '816'
+source-wordcount: '892'
 ht-degree: 0%
 ---
 # Sono stati risolti i problemi nella versione 5.2.0 Service Pack 3 (novembre 2026)
@@ -69,6 +69,11 @@ Informazioni sulle [istruzioni di aggiornamento per la versione 5.2.0 Service Pa
 - Le interfacce Sposta API, Rinomina API e Assets impediscono di rinominare una risorsa DITA con un nome di file basato su GUID in un nome di file leggibile. È ora possibile rinominare Assets con nomi di file leggibili dall&#39;utente, tuttavia non è ancora consentito rinominare un nome di file basato su GUID con un altro nome di file basato su GUID. (GUIDE-43006, GUIDE-59684)
 - Quando una risorsa non DITA, come un’immagine, migrata da una configurazione non UUID a una configurazione UUID viene ripristinata o diramata in un’altra versione, il relativo UUID cambia. I riferimenti esistenti alla risorsa non vengono più risolti e l’immagine appare interrotta negli argomenti che vi fanno riferimento. (GUIDES-58414)
 - L&#39;installazione di Experience Manager Guides Service Pack rimuove gli strumenti esterni installati in precedenza, ad esempio ACS Commons, dalla sezione **Strumenti** di AEM. (GUIDES-60365)
+
+## Connettore ossigeno
+
+- Quando si apre una mappa DITA di grandi dimensioni in Oxygen XML Author utilizzando il connettore AEM Guides UUID, l&#39;ossigeno non risponde e il check-out della mappa richiede più tempo del previsto. (GUIDES-13646)
+- Quando si crea un file aperto tramite il connettore AEM Guides UUID in Oxygen XML Author, nel selettore attributi vengono visualizzati solo i valori degli attributi del profilo di cartella globale. I valori definiti nel profilo a livello di cartella applicato alla cartella del file non vengono visualizzati. (GUIDES-62204)
 
 ## Problemi noti
 
