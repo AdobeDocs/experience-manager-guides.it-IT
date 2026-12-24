@@ -2,9 +2,9 @@
 user-guide-title: Experience Manager Guides
 user-guide-description: Leggi la documentazione sul prodotto Experience Manager Guides di Adobe.
 breadcrumb-title: Documentazione di AEM Guides
-source-git-commit: 083e48222bff829960500765eb5a9cd6dfdd1bda
+source-git-commit: f25d3fea21686c54e0f1576d37f08261e449e4cf
 workflow-type: tm+mt
-source-wordcount: '2716'
+source-wordcount: '2719'
 ht-degree: 10%
 ---
 
@@ -629,28 +629,29 @@ ht-degree: 10%
 - Knowledge Base {#knowledge-base}
   - Sessione con esperti {#expert-session}
     - [Panoramica della sessione con esperti](./knowledge-base/expert-sessions/expert-session.md)
-    - [Tradurre il contenuto](./knowledge-base/expert-sessions/translating-content-using-aem-guides-oct22.md)
-    - [Gestire i contenuti tramite le linee di base](./knowledge-base/expert-sessions/baselines-dec22.md)
-    - [Creare contenuti basati sul web](./knowledge-base/expert-sessions/webbased-authoring-jan2023.md)
-    - [Nozioni di base sulla pubblicazione nativa di PDF](./knowledge-base/expert-sessions/native-pdf-publishing-essentials-feb23.md)
-    - [Rapporti in AEM Guides](./knowledge-base/expert-sessions/basic-reports-mar2023.md)
-    - [Configurazione di contenuti e modelli](./knowledge-base/expert-sessions/content-and-template-setup-apr2023.md)
-    - [Pubblicazione PDF nativa per l’apprendimento - parte 1](./knowledge-base/expert-sessions/native-pdf-publishing-eamples-part1-june2023.md)
-    - [Apprendimento di PDF publishing nativo - Laboratorio pratico - BYOS](./knowledge-base/expert-sessions/native-pdf-publishing-hands-on-lab-sep2023.md)
-    - [Framework di estensione di AEM Guides](./knowledge-base/expert-sessions/guides-extension-framework-nov2023.md)
-    - [Integrazione origine dati esterna](./knowledge-base/expert-sessions/external-datasource-integration-dec2023.md)
-    - [Tradurre il contenuto nelle guide - parte 2](./knowledge-base/expert-sessions/translating-content-using-aem-guides-part2-feb2024.md)
-    - [Definire, gestire e utilizzare i metadati](./knowledge-base/expert-sessions/metadata-define-manage-utilize-may2024.md)
-    - [Varianti di output di AEM Sites](./knowledge-base/expert-sessions/aem-site-output-variations-jun2024.md)
-    - [Opzioni di implementazione e migrazione a Cloud](./knowledge-base/expert-sessions/migration-uuid-onprem-to-cloud.md)
-    - [Migrazione di contenuti da non-uuid a UUID](./knowledge-base/expert-sessions/migration-non-uuid-to-uuid.md)
-    - [Migrazione dei contenuti Delta](./knowledge-base/expert-sessions/migration-delta-content.md)
-    - [Pubblicazione PDF più intelligente con PDF nativo](./knowledge-base//expert-sessions/smarter-pdf-publishing-with-native-pdf.md)
-    - [Nuove funzionalità UX e AI in AEM Guides](./knowledge-base/expert-sessions/new-ux-and-ai-capabilities.md)
-    - [Pubblicazione in AEM Guides](./knowledge-base/expert-sessions/publishing-in-aem-guides-aug25.md)
-    - [Revisione dei contenuti in AEM Guides](./knowledge-base/expert-sessions/review-in-aem-guides-jan2026.md)
-    - [AEM GUIDES - MCP](./knowledge-base/expert-sessions/guides-mcp-oct2026.md)
+    - [Abilitazione di Editor 2.0](./knowledge-base/expert-sessions/editor2-0-enablement-dec26.md)
     - [AEM Guides - Rest e API Java](./knowledge-base/expert-sessions/guides-apis-nov2026.md)
+    - [AEM GUIDES - MCP](./knowledge-base/expert-sessions/guides-mcp-oct2026.md)
+    - [Revisione dei contenuti in AEM Guides](./knowledge-base/expert-sessions/review-in-aem-guides-jan2026.md)
+    - [Pubblicazione in AEM Guides](./knowledge-base/expert-sessions/publishing-in-aem-guides-aug25.md)
+    - [Nuove funzionalità UX e AI in AEM Guides](./knowledge-base/expert-sessions/new-ux-and-ai-capabilities.md)
+    - [Pubblicazione PDF più intelligente con PDF nativo](./knowledge-base//expert-sessions/smarter-pdf-publishing-with-native-pdf.md)
+    - [Migrazione dei contenuti Delta](./knowledge-base/expert-sessions/migration-delta-content.md)
+    - [Migrazione di contenuti da non-uuid a UUID](./knowledge-base/expert-sessions/migration-non-uuid-to-uuid.md)
+    - [Opzioni di implementazione e migrazione a Cloud](./knowledge-base/expert-sessions/migration-uuid-onprem-to-cloud.md)
+    - [Varianti di output di AEM Sites](./knowledge-base/expert-sessions/aem-site-output-variations-jun2024.md)
+    - [Definire, gestire e utilizzare i metadati](./knowledge-base/expert-sessions/metadata-define-manage-utilize-may2024.md)
+    - [Tradurre il contenuto nelle guide - parte 2](./knowledge-base/expert-sessions/translating-content-using-aem-guides-part2-feb2024.md)
+    - [Integrazione origine dati esterna](./knowledge-base/expert-sessions/external-datasource-integration-dec2023.md)
+    - [Framework di estensione di AEM Guides](./knowledge-base/expert-sessions/guides-extension-framework-nov2023.md)
+    - [Apprendimento di PDF publishing nativo - Laboratorio pratico - BYOS](./knowledge-base/expert-sessions/native-pdf-publishing-hands-on-lab-sep2023.md)
+    - [Pubblicazione PDF nativa per l’apprendimento - parte 1](./knowledge-base/expert-sessions/native-pdf-publishing-eamples-part1-june2023.md)
+    - [Configurazione di contenuti e modelli](./knowledge-base/expert-sessions/content-and-template-setup-apr2023.md)
+    - [Rapporti in AEM Guides](./knowledge-base/expert-sessions/basic-reports-mar2023.md)
+    - [Nozioni di base sulla pubblicazione nativa di PDF](./knowledge-base/expert-sessions/native-pdf-publishing-essentials-feb23.md)
+    - [Creare contenuti basati sul web](./knowledge-base/expert-sessions/webbased-authoring-jan2023.md)
+    - [Gestire i contenuti tramite le linee di base](./knowledge-base/expert-sessions/baselines-dec22.md)
+    - [Tradurre il contenuto](./knowledge-base/expert-sessions/translating-content-using-aem-guides-oct22.md)
   - Articoli {#kb-articles}
     - [Panoramica](./knowledge-base/kb-articles/introduction.md)
     - Authoring {#authoring}
